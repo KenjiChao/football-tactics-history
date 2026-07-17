@@ -21,11 +21,11 @@ html{scroll-behavior:smooth}
 body{background:var(--ink);color:var(--paper);font-family:var(--sans);line-height:1.85;
  -webkit-font-smoothing:antialiased;font-size:16.5px;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 48px}
 
 /* ---------- top bar ---------- */
 .topbar{position:sticky;top:0;z-index:50;background:rgba(15,17,21,.94);border-bottom:1px solid var(--line)}
-.topbar .in{max-width:1180px;margin:0 auto;padding:11px 22px;display:flex;align-items:center;justify-content:space-between}
+.topbar .in{max-width:1140px;margin:0 auto;padding:11px 48px;display:flex;align-items:center;justify-content:space-between}
 .brand{font-family:var(--disp);font-weight:700;letter-spacing:.14em;font-size:15px;text-transform:uppercase;color:var(--amber)}
 .brand b{color:var(--paper);font-weight:600}
 .menubtn{font-family:var(--disp);letter-spacing:.12em;font-size:12px;color:var(--paper);border:1px solid var(--line);padding:6px 13px;cursor:pointer;background:none;text-transform:uppercase}
@@ -149,6 +149,8 @@ a{color:inherit;text-decoration:none}
 .foot b{color:var(--amber);font-family:var(--disp);letter-spacing:.06em}
 
 @media(max-width:860px){
+ .wrap{padding:0 26px}
+ .topbar .in{padding:11px 26px}
  .era-grid{grid-template-columns:1fr;gap:26px}
  .era-side{position:static}
  .thesis .cols{grid-template-columns:1fr}
@@ -198,6 +200,7 @@ a{color:inherit;text-decoration:none}
 
 <main>
 <section class="era" id="pyramid">
+<div class="wrap">
 <div class="era-head">
 <div class="era-num">01</div>
 <div class="era-headmeta"><span class="era-epoch">1863 – 1920s</span><span class="era-tag">起源時代</span></div>
@@ -212,7 +215,9 @@ a{color:inherit;text-decoration:none}
 <div class="match-title">世紀首戰</div><div class="match-score">0–0</div>
 <p class="match-desc">1872 年蘇格蘭對英格蘭，史上首場國際賽。蘇格蘭的傳球配合對上英格蘭的個人盤帶，兩種哲學的第一次正面相遇。</p></div></aside>
 </div>
+</div>
 </section><section class="era" id="wm">
+<div class="wrap">
 <div class="era-head">
 <div class="era-num">02</div>
 <div class="era-headmeta"><span class="era-epoch">1925 – 1930s</span><span class="era-tag">起源時代</span></div>
@@ -227,7 +232,9 @@ a{color:inherit;text-decoration:none}
 <div class="match-title">改變歷史的慘敗</div><div class="match-score">Newcastle 7–0 Arsenal</div>
 <p class="match-desc">1925 年 10 月 3 日。正是這場屈辱，逼出了 WM 陣型與現代防守組織的誕生。有時候，革命來自谷底。</p></div></aside>
 </div>
+</div>
 </section><section class="era" id="danube">
+<div class="wrap">
 <div class="era-head">
 <div class="era-num">03</div>
 <div class="era-headmeta"><span class="era-epoch">1930 – 1938</span><span class="era-tag">起源時代</span></div>
@@ -244,7 +251,9 @@ a{color:inherit;text-decoration:none}
 <div class="match-title">奇蹟隊的巔峰</div><div class="match-score">奧地利 4–2 義大利</div>
 <p class="match-desc">1932 年，Meisl 的 Wunderteam 擊敗義大利奪得中歐國際盃。流動換位的足球，第一次讓世界見識到「位置不必固定」。</p></div></aside>
 </div>
+</div>
 </section><section class="era" id="magyars">
+<div class="wrap">
 <div class="era-head">
 <div class="era-num">04</div>
 <div class="era-headmeta"><span class="era-epoch">1953</span><span class="era-tag">黃金年代</span></div>
@@ -261,7 +270,9 @@ a{color:inherit;text-decoration:none}
 <div class="match-title">世紀之戰</div><div class="match-score">英格蘭 3–6 匈牙利</div>
 <p class="match-desc">1953 年溫布利。足球母國首度在主場敗給海外球隊，象徵僵化 WM 的終結與流動足球的黎明。半年後重賽，匈牙利 7–1 再勝。</p></div></aside>
 </div>
+</div>
 </section><section class="era" id="brazil424">
+<div class="wrap">
 <div class="era-head">
 <div class="era-num">05</div>
 <div class="era-headmeta"><span class="era-epoch">1958</span><span class="era-tag">黃金年代</span></div>
@@ -278,7 +289,9 @@ a{color:inherit;text-decoration:none}
 <div class="match-title">桑巴登基</div><div class="match-score">巴西 5–2 瑞典</div>
 <p class="match-desc">1958 世界盃決賽。巴西以 4–2–4 奪得隊史首冠，17 歲的 Pelé 梅開二度，後衛四人線正式登上世界舞台。</p></div></aside>
 </div>
+</div>
 </section><section class="era" id="catenaccio">
+<div class="wrap">
 <div class="era-head">
 <div class="era-num">06</div>
 <div class="era-headmeta"><span class="era-epoch">1940s – 1960s</span><span class="era-tag">黃金年代</span></div>
@@ -293,7 +306,9 @@ a{color:inherit;text-decoration:none}
 <div class="match-title">門閂的黃昏</div><div class="match-score">Celtic 2–1 Inter</div>
 <p class="match-desc">1967 歐冠決賽。崇尚全攻的蘇格蘭「里斯本雄獅」擊敗 Herrera 的 Inter，被視為進攻對防守的勝利，catenaccio 自此走下神壇。</p></div></aside>
 </div>
+</div>
 </section><section class="era" id="total">
+<div class="wrap">
 <div class="era-head">
 <div class="era-num">07</div>
 <div class="era-headmeta"><span class="era-epoch">1970s</span><span class="era-tag">黃金年代</span></div>
@@ -312,7 +327,9 @@ a{color:inherit;text-decoration:none}
 <div class="match-title">橙色風暴</div><div class="match-score">荷蘭 2–0 巴西</div>
 <p class="match-desc">1974 世界盃。Cruyff 說這場「就是全能足球成形的時刻」。雖然決賽敗給西德，這支荷蘭卻永遠改變了人們對足球的想像。</p></div></aside>
 </div>
+</div>
 </section><section class="era" id="sacchi">
+<div class="wrap">
 <div class="era-head">
 <div class="era-num">08</div>
 <div class="era-headmeta"><span class="era-epoch">1987 – 1991</span><span class="era-tag">黃金年代</span></div>
@@ -329,7 +346,9 @@ a{color:inherit;text-decoration:none}
 <div class="match-title">壓迫的極致</div><div class="match-score">AC Milan 4–0 Steaua</div>
 <p class="match-desc">1989 歐冠決賽。Sacchi 的 Milan 以行雲流水的壓迫與進攻血洗對手，宣告一個新時代的到來。</p></div></aside>
 </div>
+</div>
 </section><section class="era" id="backpass">
+<div class="wrap">
 <div class="era-head">
 <div class="era-num">09</div>
 <div class="era-headmeta"><span class="era-epoch">1992</span><span class="era-tag">現代足球</span></div>
@@ -342,7 +361,9 @@ a{color:inherit;text-decoration:none}
 <div class="match-title">規則即革命</div><div class="match-score">1992</div>
 <p class="match-desc">回傳規則生效＋英超成立。沒有哪一場比賽標誌它，但此後每一次門將腳下出球，都是這條規則的遺產。</p></div></aside>
 </div>
+</div>
 </section><section class="era" id="dreamteam">
+<div class="wrap">
 <div class="era-head">
 <div class="era-num">10</div>
 <div class="era-headmeta"><span class="era-epoch">1988 – 1996</span><span class="era-tag">現代足球</span></div>
@@ -357,7 +378,9 @@ a{color:inherit;text-decoration:none}
 <div class="match-title">夢幻隊登頂</div><div class="match-score">Barcelona 1–0 Sampdoria</div>
 <p class="match-desc">1992 歐洲冠軍盃決賽，Koeman 加時任意球絕殺。Barcelona 隊史首座歐冠，位置主義開花的第一個果實。</p></div></aside>
 </div>
+</div>
 </section><section class="era" id="wenger">
+<div class="wrap">
 <div class="era-head">
 <div class="era-num">11</div>
 <div class="era-headmeta"><span class="era-epoch">1996 – 2004</span><span class="era-tag">現代足球</span></div>
@@ -374,7 +397,9 @@ a{color:inherit;text-decoration:none}
 <div class="match-title">不敗傳奇</div><div class="match-score">38 戰不敗</div>
 <p class="match-desc">2003–04 賽季，Arsenal 整季英超零失利奪冠，並延續至 49 場不敗。英超史上僅此一次。</p></div></aside>
 </div>
+</div>
 </section><section class="era" id="mourinho">
+<div class="wrap">
 <div class="era-head">
 <div class="era-num">12</div>
 <div class="era-headmeta"><span class="era-epoch">2004 – 2010</span><span class="era-tag">現代足球</span></div>
@@ -389,7 +414,9 @@ a{color:inherit;text-decoration:none}
 <div class="match-title">黑馬封王</div><div class="match-score">Porto 3–0 Monaco</div>
 <p class="match-desc">2004 歐冠決賽。Mourinho 帶領葡萄牙球隊 Porto 奪冠，一戰成名，隨即開啟他征服英格蘭與義大利的旅程。</p></div></aside>
 </div>
+</div>
 </section><section class="era" id="tikitaka">
+<div class="wrap">
 <div class="era-head">
 <div class="era-num">13</div>
 <div class="era-headmeta"><span class="era-epoch">2008 – 2012</span><span class="era-tag">現代足球</span></div>
@@ -410,7 +437,9 @@ a{color:inherit;text-decoration:none}
 <div class="match-title">足球的完美</div><div class="match-score">Barcelona 3–1 Man Utd</div>
 <p class="match-desc">2011 Wembley 歐冠決賽。控球 68%、把球場變成一個巨大的 rondo。Ferguson 稱這是他遇過最強的對手。</p></div></aside>
 </div>
+</div>
 </section><section class="era" id="klopp">
+<div class="wrap">
 <div class="era-head">
 <div class="era-num">14</div>
 <div class="era-headmeta"><span class="era-epoch">2010 – 2015</span><span class="era-tag">現代足球</span></div>
@@ -425,7 +454,9 @@ a{color:inherit;text-decoration:none}
 <div class="match-title">全德內戰</div><div class="match-score">Bayern 2–1 Dortmund</div>
 <p class="match-desc">2013 歐冠決賽。兩支德國球隊在 Wembley 對決，Robben 89 分鐘絕殺。反搶美學雖敗猶榮，宣告德國足球的全面崛起。</p></div></aside>
 </div>
+</div>
 </section><section class="era" id="bielsa">
+<div class="wrap">
 <div class="era-head">
 <div class="era-num">15</div>
 <div class="era-headmeta"><span class="era-epoch">貫穿當代</span><span class="era-tag">現代足球</span></div>
@@ -440,7 +471,9 @@ a{color:inherit;text-decoration:none}
 <div class="match-title">改變歷史的長談</div><div class="match-score">11 小時</div>
 <p class="match-desc">2006 年，Guardiola 飛到阿根廷向 Bielsa 請教。這場沒有比分的「比賽」，間接塑造了此後十五年的頂級足球。</p></div></aside>
 </div>
+</div>
 </section><section class="era" id="anti">
+<div class="wrap">
 <div class="era-head">
 <div class="era-num">16</div>
 <div class="era-headmeta"><span class="era-epoch">2014 – 2016</span><span class="era-tag">現代足球</span></div>
@@ -461,7 +494,9 @@ a{color:inherit;text-decoration:none}
 <div class="match-title">五千分之一的奇蹟</div><div class="match-score">Leicester 奪英超</div>
 <p class="match-desc">2015–16 賽季。開季 5000 賠 1 的 Leicester City 奪得英超冠軍，是控球霸權時代最響亮的一記反擊。</p></div></aside>
 </div>
+</div>
 </section><section class="era" id="goalkick">
+<div class="wrap">
 <div class="era-head">
 <div class="era-num">17</div>
 <div class="era-headmeta"><span class="era-epoch">2019</span><span class="era-tag">當代</span></div>
@@ -474,7 +509,9 @@ a{color:inherit;text-decoration:none}
 <div class="match-title">規則打開的空間</div><div class="match-score">+640 m²</div>
 <p class="match-desc">2019 年 6 月 1 日生效。中衛得以進禁區接球，後場多出約 640 平方公尺的建構空間——當代控球足球的規則地基。</p></div></aside>
 </div>
+</div>
 </section><section class="era" id="positionism">
+<div class="wrap">
 <div class="era-head">
 <div class="era-num">18</div>
 <div class="era-headmeta"><span class="era-epoch">2019 – 2023</span><span class="era-tag">當代</span></div>
@@ -491,7 +528,9 @@ a{color:inherit;text-decoration:none}
 <div class="match-title">三冠加冕</div><div class="match-score">Man City 1–0 Inter</div>
 <p class="match-desc">2023 歐冠決賽。Stones 的中場化與 3–2–5 變陣讓 Inter 無所適從，曼城奪得隊史首座歐冠，完成三冠王。</p></div></aside>
 </div>
+</div>
 </section><section class="era" id="dezerbi">
+<div class="wrap">
 <div class="era-head">
 <div class="era-num">19</div>
 <div class="era-headmeta"><span class="era-epoch">2022 – 2024</span><span class="era-tag">當代</span></div>
@@ -506,7 +545,9 @@ a{color:inherit;text-decoration:none}
 <div class="match-title">引壓的藝術</div><div class="match-score">控球 70%+</div>
 <p class="match-desc">Brighton 在 De Zerbi 治下把後場出球變成陷阱，控球率常破七成，長傳序列僅次曼城。一支中游球隊，一場戰術革命。</p></div></aside>
 </div>
+</div>
 </section><section class="era" id="relationism">
+<div class="wrap">
 <div class="era-head">
 <div class="era-num">20</div>
 <div class="era-headmeta"><span class="era-epoch">2023 – 至今</span><span class="era-tag">最前沿</span></div>
@@ -521,7 +562,9 @@ a{color:inherit;text-decoration:none}
 <div class="match-title">哲學的實驗室</div><div class="match-score">Fluminense 0–4 Man City</div>
 <p class="match-desc">2023 世俱盃決賽。關係主義對位置主義最純粹的對撞。比分懸殊，卻讓世界看見了「空間至上」之外的另一種可能。</p></div></aside>
 </div>
+</div>
 </section><section class="era" id="hybrid">
+<div class="wrap">
 <div class="era-head">
 <div class="era-num">21</div>
 <div class="era-headmeta"><span class="era-epoch">2024 – 2025</span><span class="era-tag">最前沿</span></div>
@@ -538,7 +581,9 @@ a{color:inherit;text-decoration:none}
 <div class="match-title">系統的勝利</div><div class="match-score">PSG 5–0 Inter</div>
 <p class="match-desc">2025 歐冠決賽。Luis Enrique 的 PSG 以融合位置與關係的集體足球血洗 Inter，宣告混合時代的成熟。</p></div></aside>
 </div>
+</div>
 </section><section class="era" id="setpiece">
+<div class="wrap">
 <div class="era-head">
 <div class="era-num">22</div>
 <div class="era-headmeta"><span class="era-epoch">2021 – 至今</span><span class="era-tag">最前沿</span></div>
@@ -553,7 +598,9 @@ a{color:inherit;text-decoration:none}
 <div class="match-title">死球裡的金礦</div><div class="match-score">每 16 球進 1</div>
 <p class="match-desc">Jover 把 Arsenal 的角球效率翻倍，2023–24 追平英超單季定位球進球紀錄。足球最後一塊未被充分開採的金礦。</p></div></aside>
 </div>
+</div>
 </section><section class="era" id="data">
+<div class="wrap">
 <div class="era-head">
 <div class="era-num">23</div>
 <div class="era-headmeta"><span class="era-epoch">2018 – 至今</span><span class="era-tag">最前沿</span></div>
@@ -566,7 +613,9 @@ a{color:inherit;text-decoration:none}
 <div class="match-title">看不見的革命</div><div class="match-score">30 → 3,300</div>
 <p class="match-desc">StatsBomb 360 把每場帶位置的事件從 30 個擴增到 3,300 個。一場沒有球員上場、卻改變了所有球隊決策的革命。</p></div></aside>
 </div>
+</div>
 </section><section class="era" id="wc2026">
+<div class="wrap">
 <div class="era-head">
 <div class="era-num">24</div>
 <div class="era-headmeta"><span class="era-epoch">2026</span><span class="era-tag">最前沿</span></div>
@@ -582,6 +631,7 @@ a{color:inherit;text-decoration:none}
 <aside class="era-side"><figure class="forma"><svg viewBox="0 0 300 400" class="pitch" preserveAspectRatio="xMidYMid meet" role="img" aria-label="阿根廷的「液態陣型」：名義 4–3–3，建構期流動成 3–2–5，Messi（10）自由遊走串聯。"><rect x="13" y="13" width="274" height="374" rx="7" fill="#10161a" stroke="#2b3a33" stroke-width="1.5"/><line x1="13" y1="200" x2="287" y2="200" stroke="#243029" stroke-width="1"/><circle cx="150" cy="200" r="30" fill="none" stroke="#243029" stroke-width="1"/><circle cx="150" cy="200" r="2" fill="#243029"/><rect x="82" y="13" width="137" height="40" fill="none" stroke="#243029" stroke-width="1"/><rect x="82" y="347" width="137" height="40" fill="none" stroke="#243029" stroke-width="1"/><rect x="121" y="13" width="58" height="15" fill="none" stroke="#243029" stroke-width="1"/><rect x="121" y="372" width="58" height="15" fill="none" stroke="#243029" stroke-width="1"/><circle cx="150" cy="357" r="12" fill="#8a5a24" stroke="#0f1115" stroke-width="1.5"/><text x="150" y="360" text-anchor="middle" font-size="9" font-weight="800" fill="#12100c" font-family="Oswald,sans-serif">GK</text><circle cx="79" cy="297" r="12" fill="#b9812f" stroke="#0f1115" stroke-width="1.5"/><text x="79" y="301" text-anchor="middle" font-size="9" font-weight="800" fill="#12100c" font-family="Oswald,sans-serif">3</text><circle cx="128" cy="305" r="12" fill="#b9812f" stroke="#0f1115" stroke-width="1.5"/><text x="128" y="308" text-anchor="middle" font-size="9" font-weight="800" fill="#12100c" font-family="Oswald,sans-serif">6</text><circle cx="172" cy="305" r="12" fill="#b9812f" stroke="#0f1115" stroke-width="1.5"/><text x="172" y="308" text-anchor="middle" font-size="9" font-weight="800" fill="#12100c" font-family="Oswald,sans-serif">2</text><circle cx="150" cy="237" r="12" fill="#e0a144" stroke="#0f1115" stroke-width="1.5"/><text x="150" y="241" text-anchor="middle" font-size="9" font-weight="800" fill="#12100c" font-family="Oswald,sans-serif">5</text><circle cx="117" cy="200" r="12" fill="#e0a144" stroke="#0f1115" stroke-width="1.5"/><text x="117" y="203" text-anchor="middle" font-size="9" font-weight="800" fill="#12100c" font-family="Oswald,sans-serif">8</text><circle cx="183" cy="200" r="12" fill="#e0a144" stroke="#0f1115" stroke-width="1.5"/><text x="183" y="203" text-anchor="middle" font-size="9" font-weight="800" fill="#12100c" font-family="Oswald,sans-serif">7</text><circle cx="150" cy="170" r="12" fill="#e0a144" stroke="#0f1115" stroke-width="1.5"/><text x="150" y="173" text-anchor="middle" font-size="9" font-weight="800" fill="#12100c" font-family="Oswald,sans-serif">10</text><circle cx="123" cy="118" r="12" fill="#f2c778" stroke="#0f1115" stroke-width="1.5"/><text x="123" y="121" text-anchor="middle" font-size="9" font-weight="800" fill="#12100c" font-family="Oswald,sans-serif">9</text><circle cx="177" cy="118" r="12" fill="#f2c778" stroke="#0f1115" stroke-width="1.5"/><text x="177" y="121" text-anchor="middle" font-size="9" font-weight="800" fill="#12100c" font-family="Oswald,sans-serif">11</text><circle cx="210" cy="148" r="4.5" fill="#f5f1e6" stroke="#0f1115" stroke-width="1.2"/></svg><figcaption>阿根廷的「液態陣型」：名義 4–3–3，建構期流動成 3–2–5，Messi（10）自由遊走串聯。</figcaption></figure><div class="match"><div class="match-lab">經典時刻 · CLASSIC MOMENT</div>
 <div class="match-title">鐘擺的此刻</div><div class="match-score">Grid + Jazz</div>
 <p class="match-desc">2026 世界盃。關係主義浮上檯面，但主導的是混合模型——用位置的網格控場，用關係的爵士破門。演化仍在繼續。</p></div></aside>
+</div>
 </div>
 </section>
 </main>
