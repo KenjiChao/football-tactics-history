@@ -1,0 +1,6 @@
+img/
+*.py
+*.md
+*.txt
+shot_*.png
+c_*.png
